@@ -3,7 +3,7 @@
   <img src="./assets/profile-motion.gif" alt="Abaan | SAP ABAP developer | Build. Automate. Keep building." width="900" />
 </p>
 
-<h1 align="center">Abdurrahman (Abaan)</h1>
+<h1 align="center">Abdurrahman</h1>
 <p align="center"><strong>SAP Analyst · ABAP Developer · Automation Enthusiast</strong></p>
 
 <p align="center">
