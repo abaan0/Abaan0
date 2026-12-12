@@ -1,0 +1,16 @@
+GITHUB PROFILE README / DEVELOPER IN MOTION
+
+1. Open https://github.com/abaan0/Abaan9350/settings.
+2. Rename the repository to abaan0. It must stay public.
+3. On its main branch, upload the README.md file and assets folder from this ZIP.
+   Keep assets/profile-motion.gif at that exact relative path.
+4. Commit changes. Open https://github.com/abaan0 to see your profile README.
+
+The banner is a self-contained GIF. No scheduled workflows, tokens, hosted services,
+or external image APIs are required. The original profile repository is not modified
+by this package. GitHub's live rendering must be checked after upload.
+
+Optional: generate_banner.py is the source used to render the animation with Pillow.
+It expects DejaVu Sans Mono and Lato fonts available on a Linux machine (or change
+the font paths for your machine). You do not need Python to install the profile.
+The preview PNG shows all three animation scenes at a single point in time.

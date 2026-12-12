@@ -1,36 +1,40 @@
-<h1 align="center">Hi 👋, I'm Abdurrahman</h1>
-<h3 align="center">SAP Analyst | Automation & ABAP Developer</h3>
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=abaan9350&label=Profile%20views&color=0e75b6&style=flat" alt="abaan9350" />
+<!-- Profile README for github.com/abaan0 -->
+<p align="center">
+  <img src="./assets/profile-motion.gif" alt="Abaan | SAP ABAP developer | Build. Automate. Keep building." width="900" />
 </p>
 
-### 🚀 Current Projects
+<h1 align="center">Abdurrahman (Abaan)</h1>
+<p align="center"><strong>SAP Analyst · ABAP Developer · Automation Enthusiast</strong></p>
 
-- **[Telegram Automation Ecosystem](https://github.com/Abaan9350/telegram-automations)**: A collection of personal productivity automations connecting Telegram, Python, APIs, and external services to automate everyday tasks.
+<p align="center">
+  I work on enterprise software and build personal tools that make everyday tasks easier.<br />
+  Interested in SAP development, Python automation, APIs and practical web applications.
+</p>
 
-- **[n8n Automation Workflows](https://github.com/Abaan9350/n8n-workflows)**: A collection of n8n workflows designed to automate repetitive day-to-day tasks, notifications, data processing, and productivity workflows.
+## `$ ls projects`
 
-- **[NoteShare](https://abaan9350.github.io/NoteShare/)**: A platform for managing notes and sharing educational resources with classmates.
+| Project | What it does |
+| :--- | :--- |
+| [Telegram Automations](https://github.com/abaan0/telegram-automations) | Python-powered notifications and everyday automations. |
+| [QuickLoot](https://github.com/abaan0/QuickLoot) | Telegram alerts for food and grocery deals. |
+| [Student Guesser](https://github.com/abaan0/Student-Guesser) | An interactive guessing game built in Python. |
+| [NoteShare](https://github.com/abaan0/NoteShare) | A note-sharing platform built for college students. |
+| [Manim Animations](https://github.com/abaan0/Manim-Animations) | Experiments with mathematical and graphical animations. |
 
-- **Mentor-Mentee Dashboard**: A system designed to streamline mentor-mentee interactions, attendance tracking, and data management.
+## `$ cat tech-stack`
 
-### 🛠 Skills
+**Enterprise:** SAP · ABAP  
+**Programming:** Python · Java · JavaScript  
+**Automation:** REST APIs · Telegram bots · n8n  
+**Tools:** Git · GitHub Actions · Google Sheets
 
-- **Programming**: Java, Python, JavaScript
-- **Automation**: Python Automation, Selenium, n8n, APIs, Telegram Bots
-- **Web Development**: HTML, CSS, JavaScript, MERN Stack
-- **Enterprise Technologies**: SAP, ABAP
-- **Tools & Platforms**: Git, GitHub, Google Sheets, Render
 
-### 🤝 Looking for Collaborations
+## `$ git status`
 
-I'm open to collaborating on automation, web development, Python projects, SAP/ABAP, and innovative technology projects. Whether you're looking to build something together or have an interesting idea, feel free to reach out!
+- Building and improving personal automation tools.
+- Growing my skills in SAP ABAP and modern enterprise development.
+- Exploring practical open-source projects.
 
-### 👨‍💻 GitHub Projects
-
-Explore my other projects: [Click Here!!](https://github.com/Abaan9350?tab=repositories)
-
-### 📫 How to reach me
-
-- Email: **abaan9350@gmail.com**
+<p align="center">
+  <a href="https://github.com/abaan0?tab=repositories"><strong>Explore all repositories</strong></a>
+</p>
